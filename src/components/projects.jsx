@@ -1,5 +1,8 @@
 import {motion} from "framer-motion"
 import { FaArrowRight } from "react-icons/fa6"
+import Projectcard from "./projectcard"
+
+const projectsInfo = []
 
 const Projects = () => {
   return (
@@ -20,11 +23,13 @@ const Projects = () => {
             </p>
             <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mt-8 mx-auto max-w-4xl'>
                 {/* projects */}
-                {
+                {projectsInfo.length === 0 ? (
+                    <p className='col-span-full text-white/80'>Project details will be added soon.</p>
+                ) : (
                     projectsInfo.map((project, index) => (
                         <Projectcard key={index} {...project} />
                     ))
-                }
+                )}
 
             </div>
             <div className='mt-12 text-center'>

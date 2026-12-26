@@ -1,5 +1,7 @@
 import {motion} from 'framer-motion';
 
+const workExperience = []
+
 const Work = () => {
   return (
     <motion.div
@@ -19,7 +21,9 @@ const Work = () => {
             </p>
             <div className='max-w-4xl mx-auto'>
                 <div className='space-y-12'>
-                    {
+                    {workExperience.length === 0 ? (
+                        <p className='text-lg text-white/80'>Work experience details will be added soon.</p>
+                    ) : (
                         workExperience.map((experience, index) => (
                             <div key={index} className=' relative pl-12 before:content-[""] before:absolute before:left-0 before:top-0 before:w-[2px] before:h-full before:bg-purple cursor-pointer hover:translate-y-2 transition-all duration-300'>
                                 {/* Dot */ }
@@ -40,7 +44,7 @@ const Work = () => {
                                 </div>
                             </div>
                         ))
-                    }
+                    )}
 
                 </div>
 

@@ -1,5 +1,5 @@
-import React, { useState } from "react";
-import { FaBars } from "react-icons/fa";
+import { useState } from "react";
+import { FaBars, FaXmark } from "react-icons/fa6";
 
 
 const Navbar = () => {
@@ -51,8 +51,8 @@ const Navbar = () => {
             <div className='md:hidden'>
                 {
                     showMenu ?
-                    <faXmark onClick={()=>setShowMenu(!showMenu)} className='text-2xl cursor-pointer'/>:
-                    <faBars onClick={()=>setShowMenu(!showMenu)} className='text-2xl cursor-pointer'/>
+                    <FaXmark onClick={()=>setShowMenu(!showMenu)} className='text-2xl cursor-pointer'/>:
+                    <FaBars onClick={()=>setShowMenu(!showMenu)} className='text-2xl cursor-pointer'/>
                 }
         </div>
         </div>

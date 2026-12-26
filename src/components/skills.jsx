@@ -1,6 +1,26 @@
 import {motion} from "framer-motion"
+import { FaBrain, FaChartLine, FaPython } from "react-icons/fa"
 
-
+const skillsInfo = [
+  {
+    icon: FaPython,
+    title: "Programming",
+    description: "Working with programming languages and data tools.",
+    tags: ["Python", "SQL", "R"],
+  },
+  {
+    icon: FaBrain,
+    title: "Machine Learning",
+    description: "Applying machine learning techniques to data problems.",
+    tags: ["Scikit-learn", "TensorFlow", "Pandas", "NumPy"],
+  },
+  {
+    icon: FaChartLine,
+    title: "Data Analysis",
+    description: "Analyzing data and presenting findings clearly.",
+    tags: ["Statistics", "Matplotlib", "Seaborn", "Tableau"],
+  },
+]
 
 
 const Skills = () => {

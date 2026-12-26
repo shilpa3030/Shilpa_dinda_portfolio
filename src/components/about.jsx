@@ -1,6 +1,19 @@
 import {motion} from "framer-motion"
+import { FaChartLine, FaBrain } from "react-icons/fa"
+import {assets} from "../assets/assets.js"
 
-
+const aboutInfo = [
+  {
+    icon: FaBrain,
+    title: "Machine Learning",
+    description: "Building predictive models to turn data into useful insights.",
+  },
+  {
+    icon: FaChartLine,
+    title: "Data Analysis",
+    description: "Exploring and communicating patterns through data.",
+  },
+]
 
 
 const About = () => {

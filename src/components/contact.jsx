@@ -1,5 +1,5 @@
 import {motion} from 'framer-motion';
-import { FaMapMarkerAlt } from 'react-icons/fa';
+import { FaEnvelope, FaMapMarkerAlt, FaPhone } from 'react-icons/fa';
 import { FaGithub, FaLinkedin } from 'react-icons/fa6';
 
 const Contact = () => {
