@@ -1,0 +1,10 @@
+{% extends "dashboard/base_freelancer.html" %}
+{% block dashboard_title %}Payments · FreelanceHub{% endblock %}
+{% block page_heading %}Payments{% endblock %}
+{% block page_sub %}Track escrow status and leave a review for the client when the project is complete.{% endblock %}
+{% block dashboard_main %}
+<div class="container-fluid py-4" id="freelancer-payments-root"><p class="text-muted">Loading…</p></div>
+{% endblock %}
+{% block dashboard_scripts %}
+<script>document.addEventListener('DOMContentLoaded', function () { FreelancerDash.paymentsPage(); });</script>
+{% endblock %}

@@ -1,0 +1,10 @@
+[project]
+name = "trojanscan-ai"
+version = "2.0.0"
+description = "TrojanScan-AI - AI-powered static malware detection for critical power infrastructure software"
+requires-python = ">=3.10"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+filterwarnings = ["ignore::DeprecationWarning"]

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TrojanScan-AI — Malware Detection for Critical Power Infrastructure</title>
+  <meta name="description" content="TrojanScan-AI — Intelligent Malware Detection. Stronger Power Infrastructure.">
+  <link rel="icon" href="/logo.png" type="image/png">
+  <link rel="stylesheet" href="/static/css/style.css">
+  <script type="module" src="/static/js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="app" id="app">
+    <aside class="sidebar" id="sidebar" aria-label="Primary" hidden>
+      <a class="brand" href="#/dashboard" aria-label="TrojanScan-AI home">
+        <span class="brand-logo" aria-hidden="true"></span>
+        <span><strong>TrojanScan</strong><em>-AI</em><small>Critical power infrastructure</small></span>
+      </a>
+      <nav id="nav"></nav>
+      <p class="sidebar-foot">Intelligent Malware Detection.<br>Stronger Power Infrastructure.</p>
+    </aside>
+    <div class="sidebar-scrim" id="scrim" hidden></div>
+    <div class="main-wrap">
+      <header class="topbar" id="topbar" hidden>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open navigation" aria-controls="sidebar" aria-expanded="false"></button>
+        <h1 class="page-title" id="pageTitle">Dashboard</h1>
+        <div class="topbar-actions">
+          <button class="icon-btn" id="themeBtn" aria-label="Toggle light/dark theme"></button>
+          <div class="user-chip" id="userChip"></div>
+          <button class="btn btn-ghost btn-sm" id="logoutBtn">Sign out</button>
+        </div>
+      </header>
+      <main id="main" tabindex="-1"></main>
+    </div>
+  </div>
+  <div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+</body>
+</html>
